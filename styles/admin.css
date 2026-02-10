@@ -1,0 +1,72 @@
+
+
+
+/*admin_suscriptores  */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    padding: 30px;
+}
+
+.titulo {
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.tabla th, .tabla td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.tabla th {
+    background-color: #34495e;
+    color: white;
+}
+
+.tabla tr:hover {
+    background-color: #f1f1f1;
+}
+
+.btn-editar, .btn-eliminar {
+    padding: 6px 12px;
+    margin-right: 5px;
+    text-decoration: none;
+    border-radius: 4px;
+    color: white;
+}
+
+.btn-editar {
+    background-color: #3498db;
+}
+
+.btn-eliminar {
+    background-color: #e74c3c;
+}
+
+
+/*editar*/
+
+.formulario {
+    background: #fff;
+    padding: 20px;
+    max-width: 400px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.formulario input[type="text"],
+.formulario input[type="email"] {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
