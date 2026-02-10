@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gymppos</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/user-menu.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="img/logo.jpg" alt="Gymppos Logo">
+        </div>
+        <nav>
+            <div class="menu-toggle" id="menu-toggle">☰</div>
+            <ul id="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="Sobre_nosotros.html">Sobre nosotros</a></li>
+                <li><a href="Servicios.html">Servicios</a></li>
+                <li><a href="Planes.html">Planes</a></li>
+                <li><a href="Tienda.php">Tienda</a></li>
+                <li><a href="Contacto.html">Contacto</a></li>
+                <li><a href="login.php" id="userIcon" class="user-icon"><i class="fas fa-user"></i> Mi Cuenta</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Menú desplegable de usuario -->
+    <div id="userMenu" class="user-menu">
+        <a href="perfil.php">Ver perfil</a>
+        <a href="editar_perfil.php">Editar datos</a>
+        <a href="php/logout.php">Cerrar sesión</a>
+    </div>
+
+    <section class="hero">
+        <div class="content">
+            <h1>GYMPPOS</h1>
+            <p>SUPERA TUS LÍMITES</p>
+            <button class="btn" onclick="abrirFormulario()">Suscribirse</button>
+        </div>
+
+
+        <div class="image">
+            <img src="img/Demon_Back__-removebg-preview.png" alt="Culturista">
+        </div>
+    </section>
+
+    <section class="stats">
+        <h2 class="titulo3">Nuestras Estadísticas</h2>
+        <div class="stats-content">
+            <div class="stats-container">
+                <div class="stat1">
+                    <p>Total de suscripciones</p>
+                    <div class="contador">+50</div>
+                </div>
+                <div class="stat2">
+                    <p>Productos vendidos</p>
+                    <div class="contador">+342</div>
+                </div>
+                <div class="stat3">
+                    <p>Rutinas creadas</p>
+                    <div class="contador">+85</div>
+                </div>
+            </div>
+            <div class="trainer">
+                <img src="img/Entrenador.png" alt="Entrenador profesional">
+            </div>
+        </div>
+    </section>
+    
+
+
+
+    <section class="benefits">
+        <div class="benefits-trainer">
+            <img src="img/entrenador2.png" alt="Entrenador GymPpos">
+        </div>
+        <div class="benefits-content">
+            <h2>Beneficios de GymPepos 🏆</h2>
+            
+            <div class="benefit-box">
+                <div class="benefit-icon">💪</div>
+                <strong>Acceso a entrenamientos personalizados.</strong>
+            </div>
+            <div class="benefit-box">
+                <div class="benefit-icon">🥗</div>
+                <strong>Planes de alimentación según tu objetivo.</strong>
+            </div>
+            <div class="benefit-box">
+                <div class="benefit-icon">🎯</div>
+                <strong>Suplementos y accesorios exclusivos.</strong>
+            </div>
+            <div class="benefit-box">
+                <div class="benefit-icon">👥</div>
+                <strong>Comunidad activa y asesoramiento en WhatsApp.</strong>
+            </div>
+        </div>
+      
+    </section>
+
+
+   <!-- FORMULARIO DE SUSCRIPCIÓN -->
+<div id="formularioSuscripcion">
+    <div class="formulario-container">
+        <h2>Suscríbete</h2>
+        <form action="php/guardar_datos.php" method="POST">
+            <input type="text" name="nombre" placeholder="Nombre completo" required><br>
+            
+            <select name="tipo_documento" required>
+                <option value="">Seleccione tipo de documento</option>
+                <option value="Cédula">Cédula</option>
+                <option value="Tarjeta de Identidad">Tarjeta de Identidad</option>
+            </select><br>
+            <input type="number" name="cedula" placeholder="Número de documento" required>
+
+            <input type="email" name="correo" placeholder="Correo electrónico" required><br>
+            <button type="submit">Guardar</button>
+        </form>
+        <br>
+        <button onclick="cerrarFormulario()">Cancelar</button>
+    </div>
+</div>
+
+
+
+
+<script src="Scripts/suscribirce.js"></script>
+<script src="Scripts/menu.js"></script>
+<script src="Scripts/user-menu.js"></script>
+    
+    
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section about-section">
+                <h3>Sobre GymPepos</h3>
+                <p>GymPepos es más que un gimnasio, es una comunidad donde llevamos tu entrenamiento al siguiente nivel. Únete a nosotros y transforma tu vida.</p>
+                <div class="footer-contact">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+57 123 456 7890</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@gympepos.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Calle Principal #123, Ciudad</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Enlaces Rápidos</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="Planes.html">Planes</a></li>
+                    <li><a href="Tienda.php">Tienda</a></li>
+                    <li><a href="Contacto.html">Contacto</a></li>
+                    <li><a href="Sobre_nosotros.html">Sobre Nosotros</a></li>
+                    <li><a href="Servicios.html">Servicios</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Síguenos</h3>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/1ESALMJDWy/" target="_blank" class="social-icon facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.instagram.com/j.blancosanchez?igsh=MW9kaG5rYWZ5ZTY1OQ==" target="_blank" class="social-icon instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    
+                    <a href="https://whatsapp.com/channel/0029Vb5qv8VFMqrPxpme1S3L" target="_blank" class="social-icon whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <p>&copy; 2025 GymPepos - Todos los derechos reservados</p>
+                <div class="footer-bottom-links">
+                    <a href="terminos.html">Términos y Condiciones</a>
+                    <a href="privacidad.html">Política de Privacidad</a>
+                </div>
+            </div>
+        </div> 
+ </footer>
+    
+</body>
+</html>

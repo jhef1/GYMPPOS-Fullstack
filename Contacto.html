@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gymppos</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="img/logo.jpg" alt="Gymppos Logo">
+        </div>
+        <nav>
+            <div class="menu-toggle" id="menu-toggle">☰</div>
+            <ul id="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="Sobre_nosotros.html">Sobre nosotros</a></li>
+                <li><a href="Servicios.html">Servicios</a></li>
+                <li><a href="Planes.html">Planes</a></li>
+                <li><a href="Tienda.php">Tienda</a></li>
+                <li><a href="Contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<div class="contacto-intro">
+    <h1>¡Hablemos!</h1>
+    <p>Déjanos tus datos y te contactaremos lo más pronto posible.</p>
+</div>
+    <form class="contacto-form">
+        <div class="input-group">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" placeholder="Tu nombre" required>
+        </div>
+
+        <div class="input-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" placeholder="Tu correo electrónico" required>
+        </div>
+
+        <div class="input-group">
+            <label>¿Eres usuario del gimnasio?</label>
+            <div class="radio-group">
+                <input type="radio" id="no-usuario" name="usuario" checked>
+                <label for="no-usuario">No soy usuario</label>
+                <input type="radio" id="soy-usuario" name="usuario">
+                <label for="soy-usuario">Soy usuario</label>
+            </div>
+        </div>
+
+        <div class="input-group">
+            <label for="tipo-documento">Tipo de documento</label>
+            <select id="tipo-documento">
+                <option value="">Selecciona</option>
+                <option value="CC">Cédula</option>
+                <option value="TI">Tarjeta de identidad</option>
+                <option value="Pasaporte">Pasaporte</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label for="documento">Documento</label>
+            <input type="text" id="documento" placeholder="Número de documento">
+        </div>
+
+        <div class="input-group">
+            <label for="telefono">Teléfono móvil</label>
+            <input type="tel" id="telefono" placeholder="Tu número de teléfono">
+        </div>
+
+        <div class="input-group">
+            <label for="asunto">Asunto</label>
+            <input type="text" id="asunto" placeholder="Motivo del mensaje">
+        </div>
+
+        <div class="input-group">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" placeholder="Escribe tu mensaje aquí..." rows="4"></textarea>
+        </div>
+
+        <div class="checkbox-group">
+            <input type="checkbox" id="terminos">
+            <label for="terminos">Acepto el tratamiento de mis datos personales</label>
+        </div>
+
+        <button type="submit" class="btn-enviar">Enviar</button>
+    </form>
+
+
+
+    <script src="Scripts/menu.js"></script>
+
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section about-section">
+                <h3>Sobre GymPepos</h3>
+                <p>GymPepos es más que un gimnasio, es una comunidad donde llevamos tu entrenamiento al siguiente nivel. Únete a nosotros y transforma tu vida.</p>
+                <div class="footer-contact">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+57 123 456 7890</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@gympepos.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Calle Principal #123, Ciudad</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Enlaces Rápidos</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="Planes.html">Planes</a></li>
+                    <li><a href="Tienda.php">Tienda</a></li>
+                    <li><a href="Contacto.html">Contacto</a></li>
+                    <li><a href="Sobre_nosotros.html">Sobre Nosotros</a></li>
+                    <li><a href="Servicios.html">Servicios</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Síguenos</h3>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/1ESALMJDWy/" target="_blank" class="social-icon facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.instagram.com/j.blancosanchez?igsh=MW9kaG5rYWZ5ZTY1OQ==" target="_blank" class="social-icon instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    
+                    <a href="https://whatsapp.com/channel/0029Vb5qv8VFMqrPxpme1S3L" target="_blank" class="social-icon whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <p>&copy; 2025 GymPepos - Todos los derechos reservados</p>
+                <div class="footer-bottom-links">
+                    <a href="terminos.html">Términos y Condiciones</a>
+                    <a href="privacidad.html">Política de Privacidad</a>
+                </div>
+            </div>
+        </div> 
+ </footer>
+    
+</body>
+</html>

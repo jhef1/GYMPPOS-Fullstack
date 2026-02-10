@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pago - Gymppos</title>
+    <link rel="stylesheet" href="styles/pago.css">
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="img/logo.jpg" alt="Gymppos Logo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="Tienda.php">Volver a la tienda</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="pago-container">
+        <h1>Finalizar Compra</h1>
+        
+        <form id="pagoForm">
+            <div class="form-group">
+                <h2>Datos Personales</h2>
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" required>
+                
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" required>
+                
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" required>
+            </div>
+
+            <div class="form-group">
+                <h2>Método de Pago</h2>
+                <div class="metodo-pago-options">
+                    <div class="metodo-pago-option" data-metodo="tarjeta">
+                        <i class="fas fa-credit-card"></i>
+                        <p>Tarjeta de Crédito</p>
+                    </div>
+                    <div class="metodo-pago-option" data-metodo="pse">
+                        <i class="fas fa-university"></i>
+                        <p>PSE</p>
+                    </div>
+                    <div class="metodo-pago-option" data-metodo="efectivo">
+                        <i class="fas fa-money-bill-wave"></i>
+                        <p>Efectivo</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="resumen-pedido">
+                <h2>Resumen del Pedido</h2>
+                <div id="detallesPedido"></div>
+                <div class="total">
+                    <strong>Total: </strong>
+                    <span id="totalPedido">$0</span>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-finalizar">
+                Finalizar Compra
+            </button>
+        </form>
+    </div>
+
+    <div class="loading-overlay">
+        <div class="spinner"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="Scripts/pago.js"></script>
+</body>
+</html>
